@@ -6,6 +6,12 @@
  */
 #ifndef SOURCES_PWM_H_
 #define SOURCES_PWM_H_
+
+// ==== Input Capture Mode (TPM) ====
+#define TPM_INPUT_CAPTURE_RISING  (TPM_CnSC_ELSA_MASK)                            // Captura borda de subida
+#define TPM_INPUT_CAPTURE_FALLING (TPM_CnSC_ELSB_MASK)                            // Captura borda de descida
+#define TPM_INPUT_CAPTURE_BOTH    (TPM_CnSC_ELSA_MASK | TPM_CnSC_ELSB_MASK)       // Captura ambas
+#define TPM_CHANNEL_INTERRUPT     (TPM_CnSC_CHIE_MASK)                            // Habilita interrupção
  
 //#include "externs.h"
 #include "stdbool.h"
